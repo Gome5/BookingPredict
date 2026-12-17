@@ -91,6 +91,8 @@ BookingPredict/
 ├── notebook/
 │   └── BookingPredict.ipynb
 ├── .gitignore
+├── video/
+│   └── apresentação.mp4
 └── README.md
 ```
 
