@@ -88,11 +88,10 @@ BookingPredict/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
-├── notebook/
-│   └── BookingPredict.ipynb
 ├── .gitignore
 ├── video/
 │   └── apresentação.mp4
+├── BookingPredict.ipynb
 └── README.md
 ```
 
